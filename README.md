@@ -1,72 +1,51 @@
-# Mehedi It Solution 🏢
+# Mehedi IT Solution — Enterprise Cloud SaaS & Full-Stack Engineering Studio
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Enterprise-Software%20Engineering%20%26%20WordPress%20Studio-0284c7?style=for-the-badge" alt="Enterprise Studio" />
-  <img src="https://img.shields.io/badge/Commercial%20Portfolio-20%20Production%20Systems-10b981?style=for-the-badge" alt="Commercial Systems" />
-  <img src="https://img.shields.io/badge/Deployments-Edge%20Cloud%20%26%20WordPress-8b5cf6?style=for-the-badge" alt="Deployments" />
-</p>
+> **High-Speed, Offline-First Edge SaaS & Commercial Web Platforms** — Chattogram & Dhaka, Bangladesh | **[mehediit.com](https://mehediit.com)** | Hotline / WhatsApp: **`01788326333`**
 
-📍 **Chattogram, Bangladesh** | 📞 **Hotline:** 01788326333 | 🌐 **Website:** [mehediit.com](https://mehediit.com) | ✉️ mehediit.com@gmail.com  
-Lead Architect & Systems Engineer: **[@mdmehedisheikh](https://github.com/mdmehedisheikh)**
+[![Website](https://img.shields.io/badge/Website-mehediit.com-7C3AED?style=flat-square)](https://mehediit.com)
+[![Cloudflare Workers](https://img.shields.io/badge/Edge-Cloudflare%20Workers%20%2B%20D1-F38020?style=flat-square&logo=cloudflare&logoColor=white)](https://workers.cloudflare.com/)
+[![Offline-First PWA](https://img.shields.io/badge/Architecture-Offline--First%20PWA-7C3AED?style=flat-square)](https://web.dev/progressive-web-apps/)
+[![Lead Architect](https://img.shields.io/badge/Lead%20Engineer-Md%20Mehedi%20Sheikh-0F172A?style=flat-square&logo=github)](https://github.com/mdmehedisheikh)
 
 ---
 
-## 🚀 About Mehedi It Solution
-**Mehedi It Solution** (est. 2020) is an enterprise software engineering studio and digital agency based in Chattogram, Bangladesh. We architect, build, and maintain high-performance cloud applications, hospital/clinical ERP systems, pharmacy POS & inventory suites, real estate portals, institutional management suites, and high-conversion WordPress & WooCommerce solutions.
+## Flagship Cloud SaaS Suite (Public Source & Live Production Demos)
 
-Our solutions are engineered under rigorous engineering standards: sub-100ms global latency, mobile-first responsiveness, zero-dependency lightweight code, and broad compatibility across modern edge runtimes (Cloudflare Workers, D1 SQLite, Next.js 15/16, OpenNext, Hono) and enterprise WordPress ecosystems (PHP 7.4 through PHP 8.5).
+All 4 flagship products share a unified **Royal Purple (`#7C3AED`)** light-mode design system, **`16px+` Bangla/English typography** (`Noto Serif Bengali` + `Inter`), **1-Click HR Demo Login** at `/`, and **$0 Cloudflare Free-Tier Offline-First PWA** architecture:
 
----
-
-## 🌟 Flagship Cloud Software Products (Live Production Demos)
-
-| Product | Live Preview | Primary Architecture | Core Domain & Capabilities | Source & Architecture |
-|---|---|---|---|---|
-| **MediDesk HDMS** | [🔗 Live Cloud Demo](https://medidesk-hdms.mehedi-it-solution.workers.dev/) | Vite, React 18, Tailwind CSS, Hono, Cloudflare Workers & D1 | Hospital & Diagnostic Center Management ERP: Full RBAC & shift lifecycle, 1-phone family lookup, lab sample barcode tracking with print locking, doctor serials & referral commissions, pharmacy FEFO POS, and shift cash reconciliation. | [Public Source](https://github.com/mehedi-it/medidesk-hdms) · [Showcase](https://github.com/mdmehedisheikh/medidesk-hdms-architecture) |
-| **Doctor Serial Rx** | [🔗 Live Cloud Demo](https://doctorserialrx.mehedi-it-solution.workers.dev/) | Vite, React 18, Tailwind CSS, Cloudflare Workers, Cloudflare D1, IndexedDB | Doctor Chamber & Clinical E-Prescription Suite: 25,000+ Bangladesh medicine database, zero-duplicate patient directory, 120+ default lab tests, longitudinal Rx history, and 1-click role portals (Doctor, Compounder, Smart TV, Patient). | [Public Source](https://github.com/mehedi-it/prescription-chamber-management) · [Showcase](https://github.com/mdmehedisheikh/doctor-serial-rx-architecture) |
-| **EduAngon (এডুঅঙ্গন)** | [🔗 Live Cloud Demo](https://eduangon.mehedi-it-solution.workers.dev/) | Next.js 15, OpenNext (`@opennextjs/cloudflare`), Tailwind CSS, Cloudflare Workers & D1 | Tri-Stream Educational ERP: Strictly isolated operations for General Schools, Islamic Madrasas, and Coaching Centers. Setup wizard, lottery admission engine, PVC student ID/admit studio, 4-stage Hifz tracker, Shariah fund, and Guardian portal. | [Public Source](https://github.com/mehedi-it/eduangon) · [Showcase](https://github.com/mdmehedisheikh/eduangon-erp-architecture) |
-| **PharmaDesk Rx** | [🔗 Live Cloud Demo](https://pharmadesk-rx.mehedi-it-solution.workers.dev/) | React, TypeScript, Tailwind CSS, Cloudflare Workers & D1 | Smart Pharmacy POS, FEFO Batch Inventory & Multi-Branch Retail Management Suite: Fast barcode/generic billing, expiry & low-stock alerts, supplier ledger, and **1-Click Demo Login / PIN: `1234`**. | [Public Source](https://github.com/mehedi-it/pharmadesk-rx) |
-| **Dalal247** | [🔗 Live Cloud Demo](https://dalal247.dalal247.workers.dev) | Next.js 16, Drizzle ORM, Cloudflare Workers & D1, Tailwind CSS | Multi-Vendor Real Estate & Land Marketplace: Automated Bangladeshi land unit conversion algorithms (Katha, Bigha, Decimal to sqft), SMS broker lead routing, role dashboards (Buyer, Seller, Agent, Developer, Admin), and property filters. | [Showcase](https://github.com/mdmehedisheikh/dalal247-architecture) |
+| Product | Target Audience | Core Capabilities | Unique Differentiator | Tech Stack | Live Demo & Public Source | 1-Click HR Demo |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **MediDesk HDMS** | Hospitals, Clinics & Diagnostic Labs | OPD/IPD registry, diagnostic billing, lab reports, pharmacy POS, commissions & cash handover | **100% Offline PWA** + `<1ms` RAM search + `db.batch()` sync | React 19, TS, Vite 8, Tailwind v4, Dexie, Hono, Workers, D1 | **[Live App](https://medidesk-hdms.mehedi-it-solution.workers.dev/)** · **[Source](https://github.com/mehedi-it/medidesk-hdms)** | `admin`, `reception1`, `lab1`, `pharmacy1` |
+| **Doctor Serial Rx** | Specialist Physicians & Chambers | Serial queue, family mobile directory, 28k+ BD medicine Rx builder, pad calibrator & Waiting TV | **5–10s Keyboard Rx** + household mobile grouping | React 19, TS, Vite 8, Tailwind v4, Dexie, Hono, Workers, D1 | **[Live App](https://doctorserialrx.mehedi-it-solution.workers.dev/)** · **[Source](https://github.com/mehedi-it/prescription-chamber-management)** | 1-Click Doctor / Assistant / Admin |
+| **EduAngon (এডুঅঙ্গন)** | Schools, Madrasahs & Coaching Centers | Admissions, routines, attendance, GPA marksheets, OMR scanner, tuition fees & payroll | **3 Isolated Editions** (`School`, `Madrasa`, `Coaching`) + Bangla-first UI | Next.js 16, React 19, TS, Tailwind v4, OpenNext, Dexie, D1 | **[Live App](https://eduangon.mehedi-it-solution.workers.dev/)** · **[Source](https://github.com/mehedi-it/eduangon)** | 1-Click Principal / Teacher / Accountant |
+| **PharmaDesk Rx** | Retail Pharmacies & Dispensaries | Mouse-free POS, 33.3k+ BD medicines, FEFO expiry alerts, Baki ledger & 58mm/80mm receipts | **5s POS Checkout** + canonical duplicate guard across 224 mfg | React 19, TS, Vite 8, Tailwind v4, Dexie, Hono, Workers, D1 | **[Live App](https://pharmadesk-rx.mehedi-it-solution.workers.dev/)** · **[Source](https://github.com/mehedi-it/pharmadesk-rx)** | 1-Click Owner (PIN `1234`) / Staff |
 
 ---
 
-## 🛒 Commercial WordPress & WooCommerce Product Suite (15 Products)
+## Unified Offline-First Architecture & CI/CD Pipeline
 
-Engineered with zero-bloat architecture, achieving 90+ Core Web Vitals and full PHP 7.4–8.5 compatibility:
-
-### 🧩 Commercial WordPress Plugins
-1. **Mehedi IT BD Checkout Pro** — Dynamic 64-district and 500+ thana cascading dropdown checkout plugin for WooCommerce & CartFlows with local pre-indexed datasets, zero-AJAX lookup, and courier route validation. *(Showcase: [bd-woocommerce-checkout-architecture](https://github.com/mdmehedisheikh/bd-woocommerce-checkout-architecture))*
-2. **Photocard Social Generator** — Branded social news card generator plugin for WordPress and Elementor with Bengali calendar conversions, custom watermark overlays, and instant client-side canvas rendering. *(Showcase: [wordpress-themes-portfolio](https://github.com/mdmehedisheikh/wordpress-themes-portfolio))*
-
-### 🎨 Industry-Specific Commercial WordPress Themes (13 Products)
-*(Curated Code & Theme Architecture Showcase: [wordpress-themes-portfolio](https://github.com/mdmehedisheikh/wordpress-themes-portfolio))*
-
-| Category | Themes | Key Capabilities & Architecture |
-|---|---|---|
-| **Healthcare** | `clinic-theme` | Doctor chamber directory, diagnostic rate cards, WhatsApp appointment booking, clean CPT hooks |
-| **Real Estate** | `land-theme` | Bangladeshi land unit filters (Katha, Bigha, Decimal), interactive GPS maps, broker CTAs |
-| **Automotive** | `car-shop-theme` | Reconditioned vehicle inventory, dynamic spec attribute filter, PJAX transitions, WhatsApp showroom leads |
-| **Retail & Merch** | `ecommerce-theme`, `ecommerce-theme-2` | High-conversion single-page checkout, Customizer banner builders, Neo-Brutalist UX, 95+ PageSpeed |
-| **News & Media** | `news-theme`, `news-theme2` | Breaking news ticker, high-RPM Google AdSense responsive slots, SolaimanLipi typography |
-| **Corporate & Trade**| `meghna-theme`, `exim-theme` | Multi-demo corporate layouts, SPA transitions, export-import B2B catalogs, RFQ builder |
-| **Interior & Decor** | `furniture-theme`, `curtain-theme` | Room catalogs, fabric swatch portfolios, live WordPress Customizer pen editing |
-| **Home Repair & Trade**| `electrician-theme-plus`, `electrician-theme-pro` | High-impact emergency call CTAs, contractor bid flow, industrial dark-mode, compliance cards |
+```mermaid
+flowchart LR
+    UI["Unified Royal Purple UI (React 19 / Next.js 16)"] <--> RAM["<1ms In-Memory RAM Search Index"]
+    RAM <--> IDB["Dexie.js IndexedDB Mirror + sync_queue Outbox"]
+    SW["Workbox / Custom Service Worker"] --> UI
+    IDB -- "5-Min Batched Flush / Online Event" --> EDGE["Cloudflare Edge Worker (Hono / OpenNext)"]
+    EDGE --> D1["Single-Transaction db.batch() -> Cloudflare D1 SQLite"]
+    GH["GitHub Actions (Node 22 Typecheck + Build + D1 Migrate)"] -. "Automated Deploy" .-> EDGE
+```
 
 ---
 
-## 🔒 Source Code & Proprietary Rights Notice
-Our 4 flagship SaaS repositories (**MediDesk HDMS**, **Doctor Serial Rx**, **EduAngon**, and **PharmaDesk Rx**) are **Public** for technical review and recruitment evaluation. All 15 commercial WordPress themes/plugins and client-specific repositories remain under strict private security controls (`github.com/mehedi-it/*` Private) to safeguard client intellectual property.
+## Commercial Engineering Capabilities
 
-For architecture overviews, curated schema design contracts, and developer code-review showcases, visit lead architect **[@mdmehedisheikh's Public Showcases](https://github.com/mdmehedisheikh)**.
+Beyond our open-source flagship SaaS suite, **Mehedi IT Solution** delivers proprietary commercial systems for clients (kept in private repositories):
+- **Custom WordPress Enterprise Themes & WooCommerce Plugins** (Furniture, Clinic, Electronics, News, Real Estate, BD Checkout & Payment Gateways)
+- **Laravel & Next.js E-Commerce Platforms** with bKash / Nagad / SSLCommerz integrations
+- **Edge Serverless Migrations** moving legacy VPS workloads onto Cloudflare Workers + D1
 
 ---
 
-## 🤝 Commercial Licensing & Custom Engineering Services
-We partner with private multi-specialty hospitals, diagnostic centers, pharmacies, doctor chambers, educational institutions, real estate developers, and eCommerce merchants worldwide:
-
-- **Official Website:** [https://mehediit.com](https://mehediit.com)
-- **Direct Hotline:** +880 1788-326333
-- **Lead Systems Engineer:** [@mdmehedisheikh](https://github.com/mdmehedisheikh)
-- **Corporate GitHub:** [@mehedi-it](https://github.com/mehedi-it)
-- **Commercial Inquiry Email:** mehediit.com@gmail.com
-- **Headquarters:** Chattogram, Bangladesh
+### Contact & Source Governance
+- **Website:** [https://mehediit.com](https://mehediit.com) | **Hotline / WhatsApp:** `01788326333`
+- **Lead Architect:** [Md Mehedi Sheikh](https://github.com/mdmehedisheikh)
+- *Proprietary Notice: The 4 SaaS repositories linked above are Public for HR and technical review; all commercial WordPress themes and plugins remain strictly Private.*
